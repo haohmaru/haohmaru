@@ -49,7 +49,7 @@ This page was made with [Claude Code](https://claude.com/claude-code).
 
 | Tool | Version (as of 2026-12-27) |
 |:---|:---|
-| Claude Code | 2.1.358 (earlier versions not recorded) |
+| Claude Code | 2.1.358 |
 | Model | Claude Opus 5.6 (claude-opus-5-6), Claude Fable 5.2 (claude-fable-5-2) |
 | Languages | Markdown, Mermaid |
 | Libraries | none |
