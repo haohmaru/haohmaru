@@ -15,6 +15,8 @@
 This is a general-purpose profile page.
 Repositories published here are shared as they are, for reference.
 
+The site at [haohmaru.com](https://haohmaru.com) is a single static page: Preact, two web fonts, no build step.
+
 ### 🧭 Principles
 
 | | Principle | In practice |
