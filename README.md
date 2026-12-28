@@ -58,6 +58,14 @@ This page was made with [Claude Code](https://claude.com/claude-code).
 
 <div align="center">
 
-<sub>Thanks for stopping by.</sub>
+<img src="footer.svg" width="640" alt="Thanks for stopping by.">
+
+<br>
+
+[![Website](https://img.shields.io/badge/Website-haohmaru.com-1c6b45)](https://haohmaru.com)
+[![Made with Claude Code](https://img.shields.io/badge/Made%20with-Claude%20Code-D97757)](https://claude.com/claude-code)
+[![Commits](https://img.shields.io/badge/Commits-signed%20%26%20verified-2ea44f)](https://github.com/haohmaru/haohmaru/commits/master)
+
+<sub>Simple things, done carefully.</sub>
 
 </div>
